@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**uthox/uthox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Анимированный заголовок -->
+<a href="https://github.com">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Иконки технологий -->
+<p align="center">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</p>
+
+<br/>
+
+<!-- Карточка проекта -->
+<a href="https://github.com">
+  <img src="https://vercel.app" alt="DynamicIsland-Windows" />
+</a>
+
+<br/><br/>
+
+<!-- Статистика и языки -->
+<p align="center">
+  <img height="165em" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165em" src="https://vercel.app" alt="Top Languages" />
+</p>
+
+<br/>
+
+<!-- График активности -->
+<img src="https://vercel.app" width="95%" alt="Activity Graph" />
+
+</div>
