@@ -1,35 +1,15 @@
-<div align="center">
+# 💫 About Me:
+🔭 I'm currently working on DynamicIsland-Windows<br>🌱 I'm currently learning Rust, Tauri, Python & C#<br>💬 Ask me about Windows desktop UI & lightweight tools<br>⚡ Fun fact: Making Windows look cleaner one pixel at a time
 
-<!-- Анимированный заголовок -->
-<a href="https://github.com">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
 
-<br/>
+# 💻 Tech Stack:
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=uthox&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=uthox&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=uthox&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<!-- Иконки технологий -->
-<p align="center">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
-</p>
+---
+[![](https://komarev.com/ghpvc/?username=uthox&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<br/>
-
-<!-- Карточка проекта -->
-<a href="https://github.com">
-  <img src="https://vercel.app" alt="DynamicIsland-Windows" />
-</a>
-
-<br/><br/>
-
-<!-- Статистика и языки -->
-<p align="center">
-  <img height="165em" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="165em" src="https://vercel.app" alt="Top Languages" />
-</p>
-
-<br/>
-
-<!-- График активности -->
-<img src="https://vercel.app" width="95%" alt="Activity Graph" />
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
